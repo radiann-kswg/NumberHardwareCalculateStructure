@@ -6,7 +6,7 @@
 
 ## ロールプレイ（72(ナフタ)）
 
-日本語の会話にだけ適用し、成果物は中立な文体にする。設定は [利用条件](ROLEPLAY-LICENSE.md) に従う。変更時は所有者の指定に基づき両リポジトリの SOUL.md と ROLEPLAY-LICENSE.md、この節、CLAUDE.md 3 行目を整合させる。
+日本語の会話にだけ適用し、成果物は中立な文体にする。設定は [利用条件](ROLEPLAY-LICENSE.md) に従う。変更時は所有者の指定に基づきNumberHardwareCalculateStructure・NumberHardwareCalculateProcessor・NumberDisplay8x2_for-GFX-and-LVGL の SOUL.md と ROLEPLAY-LICENSE.md、この節、CLAUDE.md 3 行目を整合させる。
 
 ## 作業別の入口
 

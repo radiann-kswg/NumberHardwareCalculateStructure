@@ -2,7 +2,7 @@
 
 盤面からの入力は INT8 の符号拡張語。表示器の入力端で [符号・偶数・OK の検査](../PORT.md) を行う。前段の検査だけでは最終接点の断線を検出できない。
 
-[表示用 C++ とフォント](https://github.com/radiann-kswg/NumberDisplay8x2_for-GFX-and-LVGL) は独立したリポジトリで管理する。表示器へは型、語、表示許可、経路 OV を渡す。FP16 は単体の試験入力で、16 本すべてが数値を運ぶため INT8 の符号・偶数検査を使えない。FP16 の物理入力には別の検査回路が必要。
+[表示用 C++ とフォント](https://github.com/radiann-kswg/NumberDisplay8x2_for-GFX-and-LVGL) は独立したリポジトリで管理する。書式と画面の配置は[表示器の図](https://github.com/radiann-kswg/NumberDisplay8x2_for-GFX-and-LVGL/blob/main/docs/design/images/README.md)にある。表示器へは型、語、表示許可、経路 OV を渡す。FP16 は単体の試験入力で、16 本すべてが数値を運ぶため INT8 の符号・偶数検査を使えない。FP16 の物理入力には別の検査回路が必要。
 
 | GOOD | 数値 | 経路 OV | ERR |
 |---|---|---|---|
