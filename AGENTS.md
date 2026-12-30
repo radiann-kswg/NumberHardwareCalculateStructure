@@ -10,7 +10,8 @@
 
 ## 作業別の入口
 
-- [要件案](docs/REQUIREMENTS.md) で決定と提案を分ける。演算は [数値仕様](docs/ARCHITECTURE.md) と model/gates.mjs、信号は [電気設計](docs/ELECTRICAL.md) が正本。
+- [ユニット一覧](docs/REQUIREMENTS.md) から docs/units/ の対象を選ぶ。演算は [数値仕様](docs/ARCHITECTURE.md) と model/gates.mjs、送受信は [ポート](docs/PORT.md) と model/link.mjs、電気条件は [電気設計](docs/ELECTRICAL.md) が正本。CPU 全体の要件と審査状態は Processor だけで管理する。
+- 検査線を変えたら node model/verify.mjs と model/verify_link.wl で正常語、無変化の断線、無効化、誤受理を分けて確認。全マスクの再検査には model/check_link.py を使う。
 - 演算を変えたら期待値を独立に作り、`node model/verify.mjs` と対応する model/verify_*.wl を実行。境界値、全組の不一致数、意図した誤りが検出されることを記録。Processor の試験も独立作業コピーを指定して確認する。
 - 盤面と結線の変更は NumberHardwareCalculateProcessor で行う。このリポジトリのモデルは下流や他の作業コピーに依存させない。
 
