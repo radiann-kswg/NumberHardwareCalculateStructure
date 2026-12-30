@@ -1,13 +1,29 @@
 # 閲覧用の図
 
-NumHwCP8x2 の図は Claude Design のキャンバス「NumHwCP8x2 設計図」（https://claude.ai/artifact/CBX4hCA3PnfswzwAC3qnyA ）が編集元。PNG は 2 倍の解像度で書き出したもの。
+構造や流れを人が読み取るための図。Claude Design のキャンバス「[NumHwCP8x2 設計図](https://claude.ai/artifact/CBX4hCA3PnfswzwAC3qnyA)」（所有者の非公開キャンバス）の頁「Structure：ユニットの回路構造」が編集元で、ここの PNG はその書き出し。
 
-| ファイル | アートボード | 示すこと |
-|---|---|---|
-| [sign-extension-add8.png](sign-extension-add8.png) | `Main` | 16 本の線での INT8 の運び方（D7 を D15〜D8 へ写す）、4 ビット加算器 2 段、C と OV の違い |
-| [open-wire-check.png](open-wire-check.png) | `LinkCheck` | D0 が切れて 3 が 2 に見える例と、検査の線 P・OK で表示を止める案（N2、審査前） |
+- 正本ではない。内容の正本は表の「対応する正本」。食い違ったら正本を正とし、図を直す。
+- 直すときは、先にキャンバスのアートボードを直し、PNG を書き出し直して、下の表と書き出し日を合わせる。PNG を画像編集で直さない。
+- 盤面・結線・CPU 全体の図は NumberHardwareCalculateProcessor の docs/design/images/ に置き、ここには写しを置かない。
+- 回路図は KiCad の生成物で、ここには置かない。既存の CPU（7400sCCP・X5Y2DP）の図には書き足さない。
 
-- 図は論理だけを示す。IC の型番、電気の条件、遅れ、基板は含まない。
-- 値の正本は `model/gates.mjs` と、`LinkCheck` は `model/link.mjs`。食い違いがあれば、図を直す。
-- 図を直すときは、先にキャンバスを直してから PNG を書き出し直す。既存の CPU（7400sCCP・X5Y2DP）の図には書き足さない。
-- 色: 黄 = D7 の写し（符号拡張）、緑 = 桁上がり C、橙 = OV。色だけに頼らず、値を文字でも書く。
+| ファイル | アートボード | 内容 | 対応する正本 |
+|---|---|---|---|
+| [unit-structure.png](unit-structure.png) | `UnitFlow` | 1 ユニットの中の流れ（受信検査、演算、送信、合否）と、5 種のユニットの違い | docs/REQUIREMENTS.md「単体ごとの構成と合否」、docs/PORT.md、docs/units/ |
+| [sign-extension-add8.png](sign-extension-add8.png) | `Main` | INT8 の符号拡張、4 ビット加算器 2 段、C と OV の違い。README の冒頭 | docs/ARCHITECTURE.md、docs/units/ADD8.md、model/gates.mjs |
+| [open-wire-check.png](open-wire-check.png) | `LinkCheck` | D0 が切れて 3 が 2 に見える例と、P・OK で表示を止める案（N2、審査前） | docs/PORT.md、model/link.mjs。Processor の docs/FAULTS.md からも参照 |
+
+書き出し: 2026-12-30（全図を白地青枠の図面風に変更し、`unit-structure.png` を追加）。
+
+## 図の約束
+
+二つのリポジトリで同じ約束を使う。変えるときは両方のこの節を直す。
+
+- 体裁: 白地に青い枠と青い線の図面風（2026-12-30 の所有者の指定）。外側に細線と太線の図面枠、右下に表題欄（機種・図名・対応する正本・作図日）を置く。幅 1600 px、2 倍で書き出し、96 色に減色する。
+- 色: 地 `#FFFFFF`、箱の面 `#F2F7FC`、線と枠 `#1F5C99`、文字 `#12304F`、補足の文字 `#47647F`。朱 `#C8320B` は OV と異常。黄土 `#8A6400` は D7 の写し（盤面の図では定数 3）。緑 `#0B7355` は桁上がり C・検査の線・合格（盤面の図では定数 5）。文字に使う色は、地と箱の面のどちらに対しても 4.5:1 以上のコントラストを保つ。
+- 色だけで区別しない。値・端子名・状態を文字でも書く。
+- 線: 箱の枠は 1.5〜3 px、値の流れは 2〜6 px。1 px の線は図面枠の外側だけに使う。
+- 文字: 13 px 以上（表題欄の見出しだけ 13 px、図の中は 14 px 以上）。
+- 書体: 和文 Zen Kaku Gothic New、符号・型番 B612 Mono（どちらも SIL Open Font License 1.1）。書体のファイルは置かない。
+- 書くのは論理だけ。型番・電気の条件・遅れ・基板は、決まるまで書かない。審査前の案には「案」「審査前」と書く。
+- NumberWorks と学研の電子ブロックの画像・意匠・資料の図は写さない。
