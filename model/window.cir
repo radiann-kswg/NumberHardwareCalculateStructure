@@ -1,0 +1,16 @@
+* Open circuit from L / H. Worst leakage and resistor ratios for each direction.
+Vcc supply 0 4.75
+RuL supply fromL 26361
+RdL fromL 0 9900
+Il fromL 0 10u
+Cl fromL 0 200p IC=0
+RuH supply fromH 25839
+RdH fromH 0 10100
+Ih 0 fromH 10u
+Ch fromH 0 200p IC=4.75
+.tran 1n 15u uic
+.meas tran rise_time WHEN v(fromL)=1.0375 RISE=1
+.meas tran fall_time WHEN v(fromH)=1.575 FALL=1
+.meas tran final_low FIND v(fromL) AT=15u
+.meas tran final_high FIND v(fromH) AT=15u
+.end

@@ -1,6 +1,7 @@
 import assert from 'node:assert/strict';
 import './verify_port.mjs';
 import './verify_link.mjs';
+import './verify_window.mjs';
 import { encode, decode, add8, mul8 } from './gates.mjs';
 
 assert.equal(encode(-3), 0xfffd);

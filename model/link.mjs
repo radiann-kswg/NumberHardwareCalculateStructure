@@ -3,7 +3,7 @@ import { decode } from './gates.mjs';
 // Bit indexes in the simulator, not physical pin numbers.
 export const lines = Object.freeze([...Array.from({ length: 16 }, (_, i) => 'D' + i), 'OV', 'P', 'OK']);
 const OV = 1 << 16, P = 1 << 17, OK = 1 << 18;
-function checkBits(bits) {
+export function checkBits(bits) {
   if (!Number.isInteger(bits) || bits < 0 || bits >= 2 * OK) throw new RangeError('19-bit pattern');
 }
 

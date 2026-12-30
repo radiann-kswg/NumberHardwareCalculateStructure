@@ -9,6 +9,7 @@
 | 演算子 1 ユニットの内部構成と合否条件 | [単体要件](docs/REQUIREMENTS.md) |
 | 数字表示ブロック | [入力検査と表示許可](docs/units/DISPLAY16.md) ・ [GFX・LVGL の独立リポジトリ](https://github.com/radiann-kswg/NumberDisplay8x2_for-GFX-and-LVGL) |
 | 単線断線で誤値を通さない回路案 | [送受信の論理・2 語の点検](docs/PORT.md) ・ [モデル](model/link.mjs) |
+| 同じ値のまま切れた線の常時監視案 | [窓比較の回路・電圧余裕・応答時間](docs/WINDOW.md) ・ [モデル](model/window.mjs) |
 | D7 の扱い、ADD8 と MUL8 | [数値仕様](docs/ARCHITECTURE.md) ・ [演算モデル](model/gates.mjs) |
 | 接続と回路の検討 | [電気設計](docs/ELECTRICAL.md) |
 | 断線と端子の取り違え | [4 語の検査](model/verify_port.mjs) ・ [全断線パターン](model/check_opens.py) |
