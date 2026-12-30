@@ -1,6 +1,6 @@
 # NumberHardwareCalculateStructure
 
-[NumHwC8x2 本体](https://github.com/radiann-kswg/NumberHardwareCalculateProcessor) のブロック単体を定義する。16 本の数値線に INT8 を載せ、加算・乗算の結果と桁あふれを観察するための設計案。回路図・実機は未検証。
+[NumHwCP8x2 本体](https://github.com/radiann-kswg/NumberHardwareCalculateProcessor) のブロック単体を定義する。16 本の数値線に INT8 を載せ、加算・乗算の結果と桁あふれを観察するための設計案。回路図・実機は未検証。
 
 ![100＋50の各ビットと上下の加算器。折り返しは−106、Cは0、OVは1](docs/design/images/sign-extension-add8.png)
 

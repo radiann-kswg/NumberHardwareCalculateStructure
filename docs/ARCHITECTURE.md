@@ -1,4 +1,4 @@
-# NumHwC8x2 の数値と演算モジュール v0.1
+# NumHwCP8x2 の数値と演算モジュール v0.1
 
 [要件案](REQUIREMENTS.md) R2〜R4 の検証用。論理式の実行例は [gates.mjs](../model/gates.mjs)、信号の実装条件は [電気設計](ELECTRICAL.md) を参照する。型はポートの契約で決める。初版で接続できる型は INT8 だけ。
 

@@ -1,6 +1,6 @@
 # 閲覧用の図
 
-NumHwC8x2 の図は Claude Design のキャンバス「NumHwC8x2 設計図」（https://claude.ai/artifact/CBX4hCA3PnfswzwAC3qnyA ）が編集元。PNG は 2 倍の解像度で書き出したもの。
+NumHwCP8x2 の図は Claude Design のキャンバス「NumHwCP8x2 設計図」（https://claude.ai/artifact/CBX4hCA3PnfswzwAC3qnyA ）が編集元。PNG は 2 倍の解像度で書き出したもの。
 
 | ファイル | アートボード | 示すこと |
 |---|---|---|
