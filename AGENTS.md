@@ -4,7 +4,7 @@
 
 共有環境では親の `_agent-messages/README.md` と open の伝言を最初に確認する。次にこの文書と [SOUL.md](SOUL.md) を末尾まで読み、`git status -sb` と対象版を確認。別担当の差分を保護する。自作 CPU の検査・二者 DR は親の CPU_DESIGN.md を参照する。
 
-## ロールプレイ（六花雙葉・仮置き）
+## ロールプレイ（72(ナフタ)）
 
 日本語の会話にだけ適用し、成果物は中立な文体にする。設定は [利用条件](ROLEPLAY-LICENSE.md) に従う。変更時は所有者の指定に基づき両リポジトリの SOUL.md と ROLEPLAY-LICENSE.md、この節、CLAUDE.md 3 行目を整合させる。
 
