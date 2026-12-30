@@ -1,0 +1,6 @@
+/.private/
+/.temp/
+*.kicad_prl
+~*.lck
+# Local concept notes include private inventory details.
+/docs/Hardware-Programmable-Dataflow-Calculator.md
