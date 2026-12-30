@@ -6,14 +6,16 @@
 - 直すときは、先にキャンバスのアートボードを直し、PNG を書き出し直して、下の表と書き出し日を合わせる。PNG を画像編集で直さない。
 - 盤面・結線・CPU 全体の図は [NumberHardwareCalculateProcessor](https://github.com/radiann-kswg/NumberHardwareCalculateProcessor)、数値の書式と画面の図は [NumberDisplay8x2_for-GFX-and-LVGL](https://github.com/radiann-kswg/NumberDisplay8x2_for-GFX-and-LVGL) の `docs/design/images/` に置く。ここには写しを置かない。
 - 回路図は KiCad の生成物で、ここには置かない。既存の CPU（7400sCCP・X5Y2DP）の図には書き足さない。
+- `window-check.png` は電圧で見分ける案なので、「図の約束」の「書くのは論理だけ」の例外として、設計仮定の電圧を計算例と明記して書く。採否が決まったら、この図と `open-wire-check.png` のどちらを残すかを見直す。
 
 | ファイル | アートボード | 内容 | 対応する正本 |
 |---|---|---|---|
 | [unit-structure.png](unit-structure.png) | `UnitFlow` | 1 ユニットの中の流れ（受信検査、演算、送信、合否）と、5 種のユニットの違い | docs/REQUIREMENTS.md「単体ごとの構成と合否」、docs/PORT.md、docs/units/ |
 | [sign-extension-add8.png](sign-extension-add8.png) | `Main` | INT8 の符号拡張、4 ビット加算器 2 段、C と OV の違い。README の冒頭 | docs/ARCHITECTURE.md、docs/units/ADD8.md、model/gates.mjs |
 | [open-wire-check.png](open-wire-check.png) | `LinkCheck` | D0 が切れて 3 が 2 に見える例と、P・OK で表示を止める案（N2、審査前） | docs/PORT.md、model/link.mjs。Processor の docs/FAULTS.md からも参照 |
+| [window-check.png](window-check.png) | `WindowCheck` | 同じ 0 でも、つながった 0 と切れた線を電圧で見分ける案。片引きとの違い、5 V のときの帯、気づけない数（N2 の比較案、採否は未決） | docs/WINDOW.md、model/window.mjs |
 
-書き出し: 2026-12-30（全図の数値を、でんきチップとヘッドアップデイジーに変更）。
+書き出し: 2026-12-30（窓比較の案の図を追加。ほかの図は変更なし）。
 
 ## 図の約束
 
